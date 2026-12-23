@@ -42,24 +42,18 @@ test('homepage selections point to three healthcare projects and two published n
   }
 });
 
-test('homepage composition includes the workflow and writing without duplicate sections', () => {
+test('homepage composition renders the kinetic redesign with every section once', () => {
   const page = read('src/app/page.tsx');
-  const pipeline = read('src/components/field-notes/PipelineDiagram.tsx');
-  const writing = read('src/components/landing/Writing.tsx');
+  const redesign = read('src/components/redesign/Redesign.tsx');
+  const css = read('src/components/redesign/redesign.css');
 
-  for (const component of [
-    'Hero',
-    'ProofPanel',
-    'Projects',
-    'Experience',
-    'Writing',
-    'About',
-  ]) {
-    assert.match(page, new RegExp(`<${component}`));
+  assert.match(page, /<Redesign\s*\/>/);
+  for (const id of ['top', 'own', 'results', 'work', 'story', 'experience', 'writing', 'contact']) {
+    const matches = redesign.match(new RegExp(`id="${id}"`, 'g')) ?? [];
+    assert.equal(matches.length, 1, `section #${id} appears once`);
   }
-  assert.doesNotMatch(page, /<(?:Expertise|Philosophy|Setup)/);
-  assert.match(pipeline, /<ol/);
-  assert.match(pipeline, /sr-only/);
-  assert.match(writing, /getPublishedBlogPosts/);
-  assert.match(writing, /slice\(0, 2\)/);
+  assert.match(redesign, /id="splash"/);
+  assert.match(css, /prefers-reduced-motion:reduce/);
+  assert.match(redesign, /href="\/projects\/healthcare-document-ingestion"/);
+  assert.match(redesign, /href="\/blog\/per-pr-ephemeral-databases"/);
 });

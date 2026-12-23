@@ -42,10 +42,10 @@
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
   --color-card: var(--card);
-  --font-sans: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter-tight), 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
   --font-mono:
-    ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono',
-    monospace;
+    var(--font-jetbrains-mono), 'JetBrains Mono', ui-monospace, SFMono-Regular,
+    'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
   --radius-sm: 0;
   --radius-md: 0;
   --radius-lg: 0;
@@ -53,67 +53,68 @@
 }
 
 :root {
-  --paper: #f4f0e6;
-  --ink: #17191d;
-  --field-blue: #0b55a3;
-  --field-red: #a9362b;
-  --rule: rgb(23 25 29 / 24%);
-  --paper-raised: #f8f5ed;
-  --ink-secondary: #4d5868;
+  /* Kinetic redesign palette: names kept for compatibility, field-blue is now the orange accent. */
+  --paper: #f4f3ef;
+  --ink: #0c0c0c;
+  --field-blue: #c8380a;
+  --field-red: #ff4d1a;
+  --rule: rgb(12 12 12 / 16%);
+  --paper-raised: #eceae4;
+  --ink-secondary: #5b5953;
 
   --radius: 0;
   --background: var(--paper);
   --foreground: var(--ink);
   --brand: var(--field-blue);
   --brand-foreground: #ffffff;
-  --brand-muted: rgb(11 85 163 / 9%);
+  --brand-muted: rgb(255 77 26 / 10%);
   --card: var(--paper-raised);
   --card-foreground: var(--ink);
   --popover: var(--paper-raised);
   --popover-foreground: var(--ink);
   --primary: var(--field-blue);
   --primary-foreground: #ffffff;
-  --secondary: rgb(23 25 29 / 6%);
+  --secondary: rgb(12 12 12 / 6%);
   --secondary-foreground: var(--ink);
-  --muted: rgb(23 25 29 / 6%);
+  --muted: rgb(12 12 12 / 6%);
   --muted-foreground: var(--ink-secondary);
-  --accent: rgb(11 85 163 / 10%);
+  --accent: rgb(255 77 26 / 10%);
   --accent-foreground: var(--field-blue);
   --destructive: var(--field-red);
   --border: var(--rule);
-  --input: rgb(23 25 29 / 34%);
+  --input: rgb(12 12 12 / 34%);
   --ring: var(--field-blue);
 }
 
 .dark {
-  --paper: #191b1d;
-  --ink: #f3eee3;
-  --field-blue: #79b2f2;
-  --field-red: #ff8b7d;
-  --rule: rgb(243 238 227 / 25%);
-  --paper-raised: #202326;
-  --ink-secondary: #b7bdc5;
+  --paper: #0c0c0c;
+  --ink: #f1efe8;
+  --field-blue: #ff6a3d;
+  --field-red: #ff4d1a;
+  --rule: rgb(241 239 232 / 14%);
+  --paper-raised: #151515;
+  --ink-secondary: #9c998f;
 
   --background: var(--paper);
   --foreground: var(--ink);
   --brand: var(--field-blue);
-  --brand-foreground: #101820;
-  --brand-muted: rgb(121 178 242 / 13%);
+  --brand-foreground: #0c0c0c;
+  --brand-muted: rgb(255 77 26 / 14%);
   --card: var(--paper-raised);
   --card-foreground: var(--ink);
   --popover: var(--paper-raised);
   --popover-foreground: var(--ink);
   --primary: var(--field-blue);
-  --primary-foreground: #101820;
-  --secondary: rgb(243 238 227 / 8%);
+  --primary-foreground: #0c0c0c;
+  --secondary: rgb(241 239 232 / 8%);
   --secondary-foreground: var(--ink);
-  --muted: rgb(243 238 227 / 8%);
+  --muted: rgb(241 239 232 / 8%);
   --muted-foreground: var(--ink-secondary);
-  --accent: rgb(121 178 242 / 14%);
+  --accent: rgb(255 77 26 / 14%);
   --accent-foreground: var(--field-blue);
   --destructive: var(--field-red);
   --border: var(--rule);
-  --input: rgb(243 238 227 / 32%);
+  --input: rgb(241 239 232 / 30%);
   --ring: var(--field-blue);
 }
 
@@ -129,19 +130,13 @@
   body {
     @apply bg-background text-foreground;
     min-height: 100vh;
-    background-image: url('/assets/paper-grain.png');
-    background-attachment: fixed;
-    background-size: 48rem auto;
-    background-blend-mode: multiply;
-  }
-
-  .dark body {
-    background-blend-mode: soft-light;
+    background-image: radial-gradient(var(--rule) 1px, transparent 1.2px);
+    background-size: 28px 28px;
   }
 
   ::selection {
-    color: var(--ink);
-    background: rgb(121 178 242 / 42%);
+    color: #0c0c0c;
+    background: #ff4d1a;
   }
 
   :focus-visible {
@@ -151,7 +146,7 @@
 }
 
 .font-hanken-grotesk {
-  font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-inter-tight), 'Inter Tight', ui-sans-serif, system-ui, sans-serif;
 }
 
 .font-hanken-grotesk-italic {
@@ -160,7 +155,9 @@
 }
 
 .font-editorial {
-  font-family: Georgia, 'Times New Roman', ui-serif, serif;
+  font-family: var(--font-syne), 'Syne', 'Arial Black', system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
 }
 
 .text-secondary {
@@ -197,14 +194,14 @@
 
 .field-note {
   color: var(--field-blue);
-  font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
-  font-style: italic;
-  letter-spacing: 0.03em;
-  transform: rotate(-2deg);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
 }
 
 .editorial-page-title {
-  font-family: Georgia, 'Times New Roman', ui-serif, serif;
+  font-family: var(--font-syne), 'Syne', 'Arial Black', system-ui, sans-serif;
+  font-weight: 800;
   font-size: clamp(2.5rem, 7vw, 6.5rem);
   line-height: 0.94;
   letter-spacing: -0.045em;
@@ -237,7 +234,8 @@ a.tech-chip:hover {
 
 .metric-value {
   color: var(--ink);
-  font-family: Georgia, 'Times New Roman', ui-serif, serif;
+  font-family: var(--font-syne), 'Syne', 'Arial Black', system-ui, sans-serif;
+  font-weight: 800;
 }
 
 .section-rule {

@@ -22,7 +22,8 @@ test('local typography and editorial utility classes are available', () => {
   assert.match(css, /\.font-editorial\s*{/);
   assert.match(css, /\.section-label\s*{/);
   assert.match(css, /\.ruled-section\s*{/);
-  assert.match(css, /paper-grain\.png/);
+  assert.match(css, /--font-syne/);
+  assert.match(css, /radial-gradient\(var\(--rule\)/);
 });
 
 test('keyboard focus and reduced-motion behavior are explicit', () => {

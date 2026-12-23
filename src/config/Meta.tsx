@@ -16,7 +16,7 @@ export const siteConfig = {
   name: heroConfig.name,
   title: `${heroConfig.name} — ${heroConfig.title}`,
   description:
-    'Shashank Jain is a product-oriented full-stack engineer building reliable healthcare workflows across application code, data, integrations, and cloud infrastructure.',
+    'Shashank Jain is a full-stack engineer who owns backend systems, cloud infrastructure and complex workflows from design to production, across enterprise SaaS, fintech and healthcare.',
   url: process.env.NEXT_PUBLIC_URL || 'https://portfolio.jainshashank.in',
   ogImage: '/meta/opengraph-image.png',
   author: {
@@ -51,15 +51,17 @@ export const siteConfig = {
 export const pageMetadata: Record<string, PageMeta> = {
   // Home page
   '/': {
-    title: `${heroConfig.name} — Systems Field Notes`,
+    title: `${heroConfig.name} — Backend, Infrastructure and the Hard Parts`,
     description:
-      'Product-oriented full-stack engineering across healthcare workflows, backend architecture, data, integrations, and cloud infrastructure.',
+      'Full-stack engineer owning backend architecture, AWS infrastructure, data performance and reliability, with applied AI. Work across enterprise SaaS, fintech and healthcare.',
     keywords: [
       'portfolio',
-      'developer',
+      'backend engineer',
       'full-stack',
-      'healthcare engineering',
-      'revenue cycle management',
+      'cloud infrastructure',
+      'distributed systems',
+      'multi-tenant SaaS',
+      'event-driven architecture',
       'production systems',
     ],
     ogImage: '/meta/hero.png',
