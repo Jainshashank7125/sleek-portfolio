@@ -359,3 +359,8 @@ html:has(.rd){scroll-behavior:smooth;scroll-padding-top:80px}
 .rd{min-height:100vh}
 .rd .nav-r{display:flex;align-items:center;gap:8px}
 @media (prefers-reduced-motion:reduce){.rd .marquee-track .dup{display:none}}
+/* Polish after first production check */
+.rd .links li{display:flex}
+.rd .toast{opacity:0;visibility:hidden;transition:transform .45s var(--ease),opacity .3s,visibility .3s}
+.rd .toast.show{opacity:1;visibility:visible}
+.rd .node.core text.sm{font:500 14px var(--mono)}
