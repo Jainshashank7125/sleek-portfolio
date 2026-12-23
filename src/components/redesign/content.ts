@@ -48,10 +48,10 @@ export const projects: Project[] = [
     kicker: 'Backend architecture',
     title: 'Multi-tenant API platform',
     blurb:
-      'Schema-isolated Postgres multi-tenancy for services handling 1M+ requests a month.',
+      'Schema-isolated Postgres multi-tenancy, with permissions and data-access patterns per tenant.',
     body: 'Multi-tenant enterprise services with schema-isolated PostgreSQL, permissions and data-access patterns, plus asynchronous aggregation across external sources. Built at Hexaview.',
     points: [
-      '1M+ API requests a month across tenant-isolated schemas.',
+      'Tenant-isolated PostgreSQL schemas with permissions and data-access patterns.',
       '65% lower API latency from query tuning and Redis caching.',
       'Async aggregation for 50+ tenants and 50K+ records a day at 99.9% uptime, with 60% fewer redundant calls.',
     ],
@@ -188,7 +188,7 @@ export const jobs: Job[] = [
     where: 'Enterprise software, 10+ clients',
     points: [
       'Led full-stack delivery of 5+ enterprise products on Spring Boot, TypeScript and React.',
-      'Designed schema-isolated PostgreSQL multi-tenancy for services handling 1M+ requests a month.',
+      'Designed schema-isolated PostgreSQL multi-tenancy, permissions and data-access patterns.',
       'Cut API latency 65% with query tuning and Redis; built reliable Lambda/SQS event processing.',
       'Owned delivery and production debugging for 10+ clients; Top Performer Award.',
     ],
