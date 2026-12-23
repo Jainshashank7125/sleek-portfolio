@@ -284,9 +284,9 @@ export default function Redesign() {
             <p>Query tuning and Redis caching on multi-tenant enterprise services.</p>
           </li>
           <li className="stat reveal">
-            <p className="num"><span data-count="1" data-suffix="M+">1M+</span></p>
-            <p className="was">API requests a month</p>
-            <p>Schema-isolated PostgreSQL multi-tenancy with permissions and data-access patterns.</p>
+            <p className="num"><span data-count="300" data-suffix="+">300+</span></p>
+            <p className="was">auditable business rules</p>
+            <p>A runtime-configurable Drools engine across 15+ client organisations, changed without a deploy.</p>
           </li>
           <li className="stat reveal">
             <p className="num"><span data-count="99.9" data-suffix="%">99.9%</span></p>
