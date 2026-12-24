@@ -160,7 +160,7 @@ export const jobs: Job[] = [
   {
     co: 'Nodaris',
     role: 'Development Engineer',
-    when: 'Jul 2026 – present',
+    when: 'Aug 2026 – present',
     where: 'Healthcare AI startup, remote',
     points: [
       'Own backend services and AWS infrastructure (ECS, RDS, S3) with Terraform, CI/CD and migrations.',
@@ -172,7 +172,7 @@ export const jobs: Job[] = [
   {
     co: 'Quido Fintech',
     role: 'Software Development Engineer',
-    when: 'Jan 2026 – Jun 2026',
+    when: 'Nov 2025 – Aug 2026',
     where: 'Fintech and healthcare products',
     points: [
       'Secure REST APIs and AI platforms in Python/FastAPI, Java and PostgreSQL.',
@@ -184,7 +184,7 @@ export const jobs: Job[] = [
   {
     co: 'Hexaview Technologies',
     role: 'Senior Application Engineer',
-    when: 'Sep 2022 – Dec 2025',
+    when: 'Sep 2022 – Jan 2026',
     where: 'Enterprise software, 10+ clients',
     points: [
       'Led full-stack delivery of 5+ enterprise products on Spring Boot, TypeScript and React.',
