@@ -57,7 +57,7 @@ export const experiences: Experience[] = [
       'Implemented a *Drools rule-engine pipeline* for consolidated, maintainable business logic across the healthcare-provider credentialing workflow.',
       'Founding engineer on *Deeply*, an AI relationship platform — built a production LLM agent system (*Anthropic Claude SDK*), eval-driven prompts in *Langfuse*, and a per-PR *Supabase* branch-database CI/CD pipeline.',
     ],
-    startDate: 'Jan 2026',
+    startDate: 'Nov 2025',
     endDate: 'Aug 2026',
     technologies: [
       'Python',
@@ -89,7 +89,7 @@ export const experiences: Experience[] = [
       'Received the *Top Performer Award* for delivering a critical platform two weeks ahead of schedule.',
     ],
     startDate: 'Sep 2022',
-    endDate: 'Dec 2025',
+    endDate: 'Jan 2026',
     website: 'https://hexaviewtech.com',
     linkedin: 'https://www.linkedin.com/company/hexaview/',
     github: 'https://github.com/jainshashank7125',
