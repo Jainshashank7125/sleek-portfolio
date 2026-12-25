@@ -12,12 +12,29 @@ export interface PageMeta {
 }
 
 // Base site configuration
+const PRODUCTION_URL = 'https://portfolio.jainshashank.in';
+
+// Use NEXT_PUBLIC_URL only when it points at a real public host, so a
+// leftover local value never ends up in share previews, canonicals or the sitemap.
+function resolveSiteUrl(value?: string): string {
+  if (!value) return PRODUCTION_URL;
+  try {
+    const { hostname } = new URL(value);
+    if (hostname === 'localhost' || hostname === '127.0.0.1' || hostname === '0.0.0.0') {
+      return PRODUCTION_URL;
+    }
+    return value.replace(/\/$/, '');
+  } catch {
+    return PRODUCTION_URL;
+  }
+}
+
 export const siteConfig = {
   name: heroConfig.name,
   title: `${heroConfig.name} — ${heroConfig.title}`,
   description:
     'Shashank Jain is a full-stack engineer who owns backend systems, cloud infrastructure and complex workflows from design to production, across enterprise SaaS, fintech and healthcare.',
-  url: process.env.NEXT_PUBLIC_URL || 'https://portfolio.jainshashank.in',
+  url: resolveSiteUrl(process.env.NEXT_PUBLIC_URL),
   ogImage: '/meta/opengraph-image.png',
   author: {
     name: about.name,
