@@ -18,7 +18,7 @@ export const experiences: Experience[] = [
   {
     isCurrent: true,
     company: 'Nodaris AI',
-    position: 'AI Development Engineer',
+    position: 'Development Engineer',
     location: 'Remote',
     image: '',
     description: [
